@@ -1,52 +1,96 @@
-# 🌦️ SkySense - Weather Analytics & Machine Learning Pipeline
+# 🌦️ SkySense
 
-![Python](https://img.shields.io/badge/Python-3.11-blue?style=for-the-badge&logo=python)
-![Power BI](https://img.shields.io/badge/PowerBI-Dashboard-yellow?style=for-the-badge)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-ML-orange?style=for-the-badge)
-![XGBoost](https://img.shields.io/badge/XGBoost-Regressor-red?style=for-the-badge)
+<h3 align="center">
+Machine Learning Based Rainfall Prediction & Weather Analytics Dashboard
+</h3>
 
----
-
-# 📌 Project Overview
-
-SkySense is an End-to-End Weather Analytics and Machine Learning project built using Python and Power BI.
-
-The project performs:
-
-- Weather Data Cleaning
-- Exploratory Data Analysis
-- Feature Engineering
-- Machine Learning Model Training
-- Rainfall Prediction
-- Interactive Power BI Dashboard
+<p align="center">
+An End-to-End Data Analytics & Machine Learning Project built using Python, Scikit-Learn, XGBoost and Power BI.
+</p>
 
 ---
 
-# 🚀 Features
+## 🚀 Project Overview
 
-✅ Data Cleaning
+**SkySense** is an End-to-End Weather Analytics and Machine Learning project developed to analyze Indian weather data and predict rainfall using multiple Machine Learning algorithms.
 
-✅ Feature Engineering
+The project covers the complete data analytics pipeline:
 
-✅ Rainfall Prediction
-
-✅ Multiple Machine Learning Models
-
-✅ Interactive Power BI Dashboards
-
-✅ KPI Cards
-
-✅ Dynamic Filters
-
-✅ State-wise Analysis
-
-✅ Seasonal Analysis
+- 📥 Data Collection
+- 🧹 Data Cleaning
+- 📊 Exploratory Data Analysis (EDA)
+- ⚙️ Feature Engineering
+- 🤖 Machine Learning Model Training
+- 📈 Rainfall Prediction
+- 📉 Model Evaluation
+- 📊 Interactive Power BI Dashboards
 
 ---
 
-# 🛠 Tech Stack
+# 📸 Dashboard Preview
 
-### Programming
+## 🌦 Weather Analytics Dashboard
+
+<p align="center">
+<img src="images/weather_dashboard.png" width="100%">
+</p>
+
+---
+
+## 🤖 Machine Learning Rainfall Prediction Dashboard
+
+<p align="center">
+<img src="images/ml_dashboard.png" width="100%">
+</p>
+
+---
+
+# 🔄 Project Pipeline
+
+```text
+Raw Weather Dataset
+        │
+        ▼
+Data Cleaning
+        │
+        ▼
+Exploratory Data Analysis
+        │
+        ▼
+Feature Engineering
+        │
+        ▼
+Machine Learning Model Training
+        │
+        ▼
+Rainfall Prediction
+        │
+        ▼
+Power BI Dashboard
+```
+
+---
+
+# ✨ Features
+
+- ✅ End-to-End Machine Learning Pipeline
+- ✅ Weather Data Cleaning
+- ✅ Exploratory Data Analysis
+- ✅ Feature Engineering
+- ✅ Rainfall Prediction
+- ✅ Multiple ML Models Comparison
+- ✅ Interactive Power BI Dashboards
+- ✅ KPI Cards
+- ✅ Dynamic Filters
+- ✅ State-wise Weather Analysis
+- ✅ Seasonal Rainfall Analysis
+- ✅ Model Performance Comparison
+
+---
+
+# 🛠️ Tech Stack
+
+### Programming Language
 
 - Python
 
@@ -57,15 +101,40 @@ The project performs:
 - Scikit-Learn
 - XGBoost
 - Joblib
+- Matplotlib
+- Seaborn
 
 ### Visualization
 
-- Power BI Desktop
+- Microsoft Power BI
 
-### IDE
+### Development Tools
 
 - VS Code
 - Jupyter Notebook
+- Git
+- GitHub
+
+---
+
+# 🤖 Machine Learning Models
+
+The following regression models were trained and compared:
+
+- Linear Regression
+- Decision Tree Regressor
+- Random Forest Regressor
+- XGBoost Regressor
+
+---
+
+# 📈 Evaluation Metrics
+
+The models were evaluated using:
+
+- MAE (Mean Absolute Error)
+- RMSE (Root Mean Square Error)
+- R² Score
 
 ---
 
@@ -75,20 +144,28 @@ The project performs:
 SkySense
 │
 ├── cleaned_data
-│   ├── state_mapping.csv
 │   ├── district_mapping.csv
 │   ├── season_mapping.csv
+│   ├── state_mapping.csv
 │   └── station_name_mapping.csv
 │
 ├── dataset
 │
 ├── images
+│   ├── weather_dashboard.png
+│   └── ml_dashboard.png
 │
 ├── models
 │
 ├── notebooks
+│   ├── 01_Data_Cleaning.ipynb
+│   ├── 02_EDA.ipynb
+│   ├── 03_Feature_Engineering.ipynb
+│   └── 04_Model_Training.ipynb
 │
 ├── powerbi
+│   ├── SkySense.pbix
+│   └── ML Rainfall Prediction.pbix
 │
 ├── reports
 │   └── model_comparison.csv
@@ -108,7 +185,7 @@ SkySense
 
 # 📥 Dataset
 
-The original dataset is hosted on Google Drive because it exceeds GitHub's file size limit.
+The original dataset is not included in this repository because it exceeds GitHub's file size limit.
 
 ## Download Dataset
 
@@ -120,11 +197,9 @@ https://drive.google.com/file/d/1E7UX_n57kilHtsH_coJEPTwrrnVN0842/view?usp=drive
 
 ## Dataset Setup
 
-Download the ZIP file.
-
-Extract it.
-
-Copy the extracted dataset inside:
+1. Download the ZIP file.
+2. Extract the ZIP file.
+3. Copy the dataset into the following folder:
 
 ```text
 dataset/
@@ -132,15 +207,21 @@ dataset/
 
 ---
 
-# ▶️ Installation
+# ⚙️ Installation
 
-Clone Repository
+Clone the repository
 
 ```bash
 git clone https://github.com/shivamakashproj/SkySense.git
 ```
 
-Install Dependencies
+Move into the project
+
+```bash
+cd SkySense
+```
+
+Install dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -148,27 +229,33 @@ pip install -r requirements.txt
 
 ---
 
-# ▶️ Run Project
+# ▶️ Run the Project
 
-### Step 1
+### Step 1 — Data Cleaning
 
 ```bash
 python scripts/clean_data.py
 ```
 
-### Step 2
+---
+
+### Step 2 — Feature Engineering
 
 ```bash
 python scripts/feature_engineering.py
 ```
 
-### Step 3
+---
+
+### Step 3 — Train Machine Learning Models
 
 ```bash
 python scripts/train_model.py
 ```
 
-### Step 4
+---
+
+### Step 4 — Generate Predictions
 
 ```bash
 python scripts/predict.py
@@ -180,59 +267,61 @@ python scripts/predict.py
 
 Running the pipeline automatically creates:
 
-- cleaned_data/india_weather_cleaned.csv
-- cleaned_data/weather_ml_dataset.csv
-- models/rainfall_prediction_model.pkl
-- reports/model_comparison.csv
-- reports/sample_predictions.csv
+```
+cleaned_data/
+│
+├── india_weather_cleaned.csv
+└── weather_ml_dataset.csv
+
+models/
+│
+└── rainfall_prediction_model.pkl
+
+reports/
+│
+├── model_comparison.csv
+└── sample_predictions.csv
+```
 
 ---
 
-# 📊 Dashboard 1
+# 📊 Power BI Dashboards
 
-Weather Analytics Dashboard
+### Dashboard 1
 
-(Add Screenshot)
-
----
-
-# 🤖 Dashboard 2
-
-Machine Learning Rainfall Prediction Dashboard
-
-(Add Screenshot)
+- Weather Analytics
+- KPI Cards
+- Rainfall Trends
+- Temperature Analysis
+- Seasonal Analysis
 
 ---
 
-# 🤖 Machine Learning Models
+### Dashboard 2
 
-- Linear Regression
-- Decision Tree
-- Random Forest
-- XGBoost
-
----
-
-# 📈 Evaluation Metrics
-
-- MAE
-- RMSE
-- R² Score
+- Machine Learning Dashboard
+- Model Comparison
+- MAE Comparison
+- RMSE Comparison
+- R² Comparison
+- Rainfall Prediction
 
 ---
 
-# 🔮 Future Improvements
+# 🚀 Future Improvements
 
-- Live Weather API
+- Live Weather API Integration
+- Streamlit Web Application
+- Azure Cloud Deployment
+- Time Series Forecasting
+- Deep Learning Models
 - Real-Time Dashboard
-- Streamlit Deployment
-- Azure Deployment
 
 ---
 
 # 👨‍💻 Author
 
-Shivam
+### Shivam
 
 GitHub
 
@@ -240,4 +329,14 @@ https://github.com/shivamakashproj
 
 ---
 
-⭐ If you found this project helpful, please consider giving it a Star.
+# ⭐ Support
+
+If you found this project useful, please consider giving it a ⭐ on GitHub.
+
+It really helps and motivates future development.
+
+---
+
+<h3 align="center">
+⭐ Thank you for visiting SkySense ⭐
+</h3>
