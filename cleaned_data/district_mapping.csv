@@ -1,0 +1,315 @@
+district_id,district_name
+0,Agra
+1,Ahmedabad
+2,Ahmednagar
+3,Aizawl
+4,Ajmer
+5,Akola
+6,Alappuzha
+7,Aligarh
+8,Alwar
+9,Ambala
+10,Amravati
+11,Amreli
+12,Amritsar
+13,Anand
+14,Anantnag
+15,Angul
+16,Araria
+17,Aurangabad
+18,Bagalkote
+19,Bahraich
+20,Balaghat
+21,Balasore
+22,Ballari
+23,Banaskantha
+24,Banda
+25,Bankura
+26,Bapatla
+27,Baramulla
+28,Bareilly
+29,Barmer
+30,Bastar
+31,Bathinda
+32,Belagavi
+33,Bengaluru Rural
+34,Bengaluru Urban
+35,Betul
+36,Bhadradri Kothagudem
+37,Bhadrak
+38,Bhagalpur
+39,Bhavnagar
+40,Bhilwara
+41,Bhopal
+42,Bidar
+43,Bijapur
+44,Bijnor
+45,Bikaner
+46,Bilaspur
+47,Birbhum
+48,Buldhana
+49,Bundi
+50,Cachar
+51,Chamarajanagar
+52,Chandigarh
+53,Chandrapur
+54,Chennai
+55,Chhatarpur
+56,Chhindwara
+57,Chikkaballapura
+58,Chikkamagaluru
+59,Chitradurga
+60,Chittorgarh
+61,Churu
+62,Coimbatore
+63,Cooch Behar
+64,Cuddalore
+65,Cuttack
+66,Dakshin Dinajpur
+67,Dakshina Kannada
+68,Daman
+69,Damoh
+70,Darbhanga
+71,Darjeeling
+72,Datia
+73,Davangere
+74,Dehradun
+75,Devbhumi Dwarka
+76,Dhar
+77,Dharmapuri
+78,Dharwad
+79,Dhubri
+80,Dibrugarh
+81,Dima Hasao
+82,Dindigul
+83,Diu
+84,Durg
+85,East Champaran
+86,East Godavari
+87,East Khasi Hills
+88,East Siang
+89,East Singhbhum
+90,Ernakulam
+91,Gadag
+92,Gandhinagar
+93,Ganganagar
+94,Gangtok
+95,Ganjam
+96,Gaurela-Pendra-Marwahi
+97,Gaya
+98,Ghazipur
+99,Gir Somnath
+100,Goalpara
+101,Golaghat
+102,Gondia
+103,Gorakhpur
+104,Guna
+105,Guntur
+106,Gwalior
+107,Hamirpur
+108,Hanumakonda
+109,Hardoi
+110,Hassan
+111,Haveri
+112,Hisar
+113,Hojai
+114,Hooghly
+115,Howrah
+116,Hyderabad
+117,Imphal West
+118,Indore
+119,Jabalpur
+120,Jagatsinghpur
+121,Jaipur
+122,Jaisalmer
+123,Jalaun
+124,Jalgaon
+125,Jalna
+126,Jalpaiguri
+127,Jammu
+128,Jamnagar
+129,Jhansi
+130,Jharsuguda
+131,Jhunjhunu
+132,Jiribam
+133,Jodhpur
+134,Jorhat
+135,Kachchh
+136,Kakinada
+137,Kalaburagi
+138,Kalahandi
+139,Kalimpong
+140,Kamrup
+141,Kamrup Metropolitan
+142,Kangra
+143,Kannur
+144,Kanpur Nagar
+145,Kanyakumari
+146,Karaikal
+147,Karnal
+148,Karur
+149,Keonjhar
+150,Khammam
+151,Khandwa
+152,Khargone
+153,Khordha
+154,Kodagu
+155,Kohima
+156,Kolhapur
+157,Kolkata
+158,Kollam
+159,Koppal
+160,Koraput
+161,Kota
+162,Kottayam
+163,Kozhikode
+164,Krishna
+165,Kullu
+166,Kurnool
+167,Lakhimpur
+168,Lakshadweep
+169,Latur
+170,Lucknow
+171,Ludhiana
+172,Madurai
+173,Mahabubnagar
+174,Maharajganj
+175,Mahendragarh
+176,Malappuram
+177,Malda
+178,Mandi
+179,Mandla
+180,Mandya
+181,Mayurbhanj
+182,Medak
+183,Meerut
+184,Moradabad
+185,Mumbai City
+186,Mumbai Suburban
+187,Murshidabad
+188,Muzaffarpur
+189,Mysuru
+190,NTR
+191,Nadia
+192,Nagaon
+193,Nagapattinam
+194,Nagpur
+195,Nainital
+196,Nalgonda
+197,Nanded
+198,Nandyal
+199,Narmadapuram
+200,Narsinghpur
+201,Nashik
+202,Nellore
+203,New Delhi
+204,Nicobar
+205,Nilgiris
+206,Nizamabad
+207,North & Middle Andaman
+208,North Goa
+209,Palakkad
+210,Palamu
+211,Palghar
+212,Pali
+213,Parbhani
+214,Paschim Bardhaman
+215,Paschim Medinipur
+216,Pathankot
+217,Patiala
+218,Patna
+219,Peddapalli
+220,Porbandar
+221,Prakasam
+222,Prayagraj
+223,Puducherry
+224,Pune
+225,Purba Bardhaman
+226,Purba Medinipur
+227,Puri
+228,Purnia
+229,Purulia
+230,Rae Bareli
+231,Raichur
+232,Raigad
+233,Raipur
+234,Raisen
+235,Rajgarh
+236,Rajkot
+237,Rajnandgaon
+238,Ramanathapuram
+239,Ramban
+240,Rampur
+241,Ranchi
+242,Ratlam
+243,Ratnagiri
+244,Rewa
+245,Ri-Bhoi
+246,Rohtak
+247,Rohtas
+248,Sagar
+249,Salem
+250,Sambalpur
+251,Sangli
+252,Saran
+253,Satara
+254,Satna
+255,Sawai Madhopur
+256,Seoni
+257,Shahjahanpur
+258,Shajapur
+259,Sheopur
+260,Shimla
+261,Shivamogga
+262,Shivpuri
+263,Sidhi
+264,Sikar
+265,Sindhudurg
+266,Sirohi
+267,Solan
+268,Solapur
+269,Sonitpur
+270,South 24 Parganas
+271,South Andaman
+272,South Goa
+273,Sri Sathya Sai
+274,Srikakulam
+275,Srinagar
+276,Sundargarh
+277,Supaul
+278,Surat
+279,Surendranagar
+280,Surguja
+281,Tehri Garhwal
+282,Thanjavur
+283,Theni
+284,Thiruvananthapuram
+285,Thoothukudi
+286,Thrissur
+287,Tikamgarh
+288,Tiruchirappalli
+289,Tirunelveli
+290,Tirupati
+291,Tirupattur
+292,Tiruvallur
+293,Udaipur
+294,Udalguri
+295,Udham Singh Nagar
+296,Ujjain
+297,Umaria
+298,Una
+299,Unakoti
+300,Uttara Kannada
+301,Vadodara
+302,Valsad
+303,Varanasi
+304,Vellore
+305,Vidisha
+306,Virudhunagar
+307,Visakhapatnam
+308,Wardha
+309,Washim
+310,West Godavari
+311,West Tripura
+312,YSR
+313,Yavatmal

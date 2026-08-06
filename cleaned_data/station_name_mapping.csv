@@ -1,0 +1,407 @@
+station_name_id,station_name_name
+0,Agartala
+1,Agatti / Kavaratti
+2,Agra
+3,Agumbe
+4,Ahmadabad
+5,Ahmadnagar
+6,Aijal
+7,Ajmer
+8,Akola
+9,Alapuzha
+10,Alibag
+11,Aligarh
+12,Allahabad / Bamhrauli
+13,Alwar
+14,Ambala
+15,Ambala / Amb?la
+16,Ambikapur
+17,Amini Divi
+18,Amraoti
+19,Amreli
+20,Amritsar
+21,Anantapur
+22,Angul
+23,Arogyavaram
+24,Atiramapattinam
+25,Aurangabad
+26,Aurangabad Chikalthan Aerodrome
+27,Bagalkote / Mangoli
+28,Bagati
+29,Bahraich
+30,Balasore
+31,Balurghat
+32,Banda
+33,Bangalore
+34,Bangalore / Bengaluru / Devenahalli / BIAL 2 Wheeler Parking
+35,Bangalore / Hindustan Airport
+36,Banihal
+37,Bankura
+38,Bapatla
+39,Baramati
+40,Barapani / Bara Pani
+41,Bareilly
+42,Baripada
+43,Barmer
+44,Baroda / Vadodara
+45,Baroda Aerodrome
+46,Belgaum
+47,Belgaum / Sambra
+48,Bellary
+49,Berhampore
+50,Betul
+51,Bhagalpur
+52,Bhatinda
+53,Bhaunagar
+54,Bhawanipatna
+55,Bhilwara
+56,Bhopal / Bairagarh
+57,Bhubaneswar
+58,Bhuj-Rudramata
+59,Bhuntar
+60,Bidar Airport
+61,Bijapur
+62,Bikaner
+63,Bilaspur
+64,Bombay / Colaba
+65,Bombay / Juhu
+66,Bombay / Santacruz
+67,Bramhapuri
+68,Buldana
+69,Bulsar
+70,Bundi
+71,Burdwan
+72,Calcutta / Alipore
+73,Calcutta / Dum Dum
+74,Calicut / Kondotti
+75,Canning
+76,Cannur
+77,Car Nicobar
+78,Chamarajnagar / Chamrajnagar
+79,Chandbali
+80,Chandigarh / S?rajpur
+81,Chandrapur
+82,Chaparmukh
+83,Chapra
+84,Cherrapunji
+85,Chhindwara
+86,Chickmagalur
+87,Chikkanahalli / Sadali
+88,Chintamani / Sugut?ru
+89,Chitradurga
+90,Chittorgarh
+91,Churu
+92,Cochin / K?ladi
+93,Cochin / Willingdon
+94,Cochin Int. Airport / K?ladi
+95,Coimbatore
+96,Coimbatore / Peelamedu
+97,Contai
+98,Cooch Behar
+99,Coonoor
+100,Cuddalore
+101,Cuddapah
+102,Cuttack
+103,Cwc Vishakhapatnam / Waltair
+104,Dahanu
+105,Daltonganj
+106,Daman
+107,Daman / Dam?n
+108,Damoh
+109,Darbhanga
+110,Darjeeling
+111,Datia
+112,Davangere / SM Krishna Ext.
+113,Deesa
+114,Dehradun
+115,Dehradun / R?ni Pokhri
+116,Dehri
+117,Dhar
+118,Dharmapuri
+119,Dharmpur
+120,Dharmsala
+121,Dharwad
+122,Dhubri
+123,Dhubri Rupsi
+124,Diamond Harbour
+125,Dibrugarh / Mohanbari
+126,Digha
+127,Diu
+128,Durg
+129,Dwarka
+130,Erinpura / Jawai Dam Site
+131,Forbesganj
+132,Fort Cochin
+133,Fursatganj / R?e Bareli
+134,Gadag
+135,Gandhinagar
+136,Ganganagar
+137,Gangtok
+138,Gauhati
+139,Gaya
+140,Ghazipur
+141,Goa / Dabolim Airport
+142,Goa / Panjim
+143,Goalpara
+144,Golaghat
+145,Gondia
+146,Gopalpur
+147,Gorakhpur
+148,Gulbarga
+149,Gulmarg
+150,Guna
+151,Gwalior
+152,Haflong
+153,Hamirpur
+154,Hanamkonda
+155,Hardoi
+156,Harnai
+157,Hassan
+158,Haveri / H?veri
+159,Hissar
+160,Honavar
+161,Hoshangabad
+162,Hut Bay
+163,Hyderabad / Anthredigudam
+164,Hyderabad Airport
+165,Imphal Tulihal
+166,Indore
+167,Jabalpur
+168,Jagdalpur
+169,Jaipur / Sanganer
+170,Jaisalmer
+171,Jalgaon
+172,Jalna / Badnapur
+173,Jalpaiguri
+174,Jammu
+175,Jammu / R?mb?gh
+176,Jamnagar
+177,Jamshedpur
+178,Jeur
+179,Jhansi
+180,Jharsuguda
+181,Jindal Vijaynagar
+182,Jodhpur
+183,Jorhat / Lengrabhita
+184,K. Paramathy
+185,Kailashahar
+186,Kakinada
+187,Kalimpong
+188,Kalingapatam
+189,Kandla Aerodrome
+190,Kangra / Chari
+191,Kanniyakumari
+192,Kanpur
+193,Kanpur / Chakeri
+194,Karaikal
+195,Karnal
+196,Karwar
+197,Kavali
+198,Keongjhargarh
+199,Keshod
+200,Khajuraho
+201,Khammam
+202,Khandwa
+203,Khargone
+204,Kodaikanal
+205,Kohima
+206,Kolhapur
+207,Koppal
+208,Koraput
+209,Kota Aerodrome
+210,Kothagudem
+211,Kottayam
+212,Kovilangulam / Aruppukkottai
+213,Kozhikode
+214,Krishnanagar
+215,Kurnool
+216,Lengpui / Hmunpui
+217,Long Island
+218,Lucknow
+219,Lucknow / Amausi
+220,Ludhiana
+221,Ludhiana / Dor?ha
+222,Lumding
+223,M. O. Ranchi
+224,M.O. Agathi Airport / Kavaratti
+225,M.O. Karipur Airport / Kondotti
+226,M.O. Pondicherry / Puducherry
+227,Machilipatnam
+228,Madikeri
+229,Madras
+230,Madras / Minambakkam
+231,Madurai
+232,Mahabaleshwar
+233,Mahabubnagar
+234,Mahuva
+235,Majbat
+236,Malanjkhand
+237,Malda
+238,Malegaon
+239,Mana / Raipur
+240,Manali
+241,Mandi
+242,Mandla
+243,Mandya
+244,Mangalore / Bajpe
+245,Mangalore / Panambur
+246,Manipur Road / R?jb?ri
+247,Matheran
+248,Maya Bandar
+249,Medak
+250,Meerut
+251,Midnapore
+252,Minicoy
+253,Moradabad
+254,Mormugao
+255,Mount Abu
+256,Mukteshwar Kumaon
+257,Muzaffarpur
+258,Mysore
+259,Nagappattinam
+260,Nagpur Mayo Hospital
+261,Nagpur Sonegaon
+262,Nainital
+263,Najibabad
+264,Nalgonda
+265,Naliya
+266,Nancowry
+267,Nanded
+268,Nandigama
+269,Nandyal
+270,Narnaul
+271,Narsapur
+272,Narsinghpur
+273,Nasik
+274,Nasik Ozar
+275,Nautanwa
+276,Nellore
+277,New Delhi / Palam
+278,New Delhi / Safdarjung
+279,New Kandla
+280,Nilambur
+281,Nizamabad
+282,North Lakhimpur
+283,Nowgong
+284,Okha
+285,Ondal / And?l
+286,Ongole
+287,Orai
+288,Pachmarhi
+289,Palakkad
+290,Palayankottai
+291,Pamban
+292,Panagarh / P?n?garh
+293,Pantnagar
+294,Paradip C. W. R.
+295,Parangipettai
+296,Parbhani
+297,Pasighat
+298,Pathankot / Path?nkot
+299,Patiala
+300,Patna
+301,Pbo Raipur
+302,Pendra Road
+303,Periakulum / Ellakkal
+304,Phalodi
+305,Pilani
+306,Pondicherry / Auroville
+307,Poona
+308,Poona / Lohogaon Aerodrome
+309,Porbandar
+310,Port Blair
+311,Port Blair / Portblair / Austin?b?d
+312,Punalur
+313,Puri
+314,Purnea
+315,Purulia
+316,Qazi Gund
+317,Raichur
+318,Raipur / Phundardih
+319,Raisen
+320,Rajahmundry / R?j?nagaram
+321,Rajgarh
+322,Rajkot
+323,Rajnandgaon / R?j N?ndgaon
+324,Ramgundam
+325,Rampur
+326,Ranchi / Silwai
+327,Rangia
+328,Ratlam
+329,Ratnagiri
+330,Raxaul
+331,Rentachintala
+332,Rewa
+333,Rohtak
+334,Rourkela
+335,Sabaur
+336,Sagar
+337,Salem
+338,Sambalpur
+339,Sangli
+340,Satara
+341,Satna
+342,Sawai Madhopur
+343,Seoni
+344,Shahjahanpur
+345,Shajapur
+346,Shanti Niketan
+347,Sheopur
+348,Shillong
+349,Shimla
+350,Shimla / Kanda
+351,Shimoga
+352,Shirali
+353,Shivpuri
+354,Sholapur
+355,Sidhi
+356,Sikar
+357,Silchar
+358,Siliguri
+359,Srinagar
+360,Sundargarh
+361,Sundernagar / Sundarnagar
+362,Supaul
+363,Surat
+364,Surat / Magdala
+365,Surendranagar
+366,T.B.I.A
+367,Tehri
+368,Tezpur
+369,Thanjavur
+370,Thiruvananthapuram
+371,Thrissur
+372,Tikamgarh
+373,Tiruchchirapalli
+374,Tirupathi
+375,Tirupati / Renigunta
+376,Tiruppattur
+377,Tiruttani
+378,Tondi
+379,Tuni
+380,Tuticorin New Port
+381,Udaipur
+382,Udaipur / Naramagra
+383,Udaipur Dabok
+384,Udgir
+385,Udhagamandalam
+386,Ujjain
+387,Uluberia
+388,Umaria
+389,Una
+390,Vallabh Vidyanagar
+391,Valparai
+392,Varanasi
+393,Varanasi / Babatpur
+394,Vellore
+395,Vengurla
+396,Veraval
+397,Vidisha
+398,Vijayawada / Gannavaram
+399,Vishakhapatnam
+400,Vishakhapatnam / Gajuwaka
+401,Vizagapatam / Gajuwaka
+402,Wardha
+403,Washim / W?sh?m
+404,Yeotmal
+405,Yercaud

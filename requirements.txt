@@ -1,0 +1,10 @@
+﻿pip show pandas
+pip show numpy
+pip show matplotlib
+pip show seaborn
+pip show scikit-learn
+pip show xgboost
+pip show joblib
+pip show jupyter
+pip show notebook
+pip show openpyxl
